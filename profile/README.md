@@ -47,6 +47,10 @@
 
 [![LEDdriverMINI](https://img.shields.io/badge/LEDdriverMINI-6f42c1?style=for-the-badge&logo=circuitverse&logoColor=white)](https://github.com/HardwareUAs/Others/tree/main/LEDdriverMINI) [![4.5~25V](https://img.shields.io/badge/4.5~25V-0969da?style=for-the-badge)](#) [![400mA](https://img.shields.io/badge/400mA-cf222e?style=for-the-badge)](#) [![14.9×11.5 mm](https://img.shields.io/badge/14.9%C3%9711.5%20mm-555555?style=for-the-badge)](#)
 
+[![NanoSD](https://img.shields.io/badge/NanoSD-6f42c1?style=for-the-badge&logo=circuitverse&logoColor=white)](https://github.com/HardwareUAs/Others/tree/main/NanoSD) [![3.3V](https://img.shields.io/badge/3.3V-0969da?style=for-the-badge)](#) [![SPI](https://img.shields.io/badge/SPI-2da44e?style=for-the-badge)](#) [![22.5×14.8 mm](https://img.shields.io/badge/22.5%C3%9714.8%20mm-555555?style=for-the-badge)](#)
+
+[![UPS 5V](https://img.shields.io/badge/UPS%205V-6f42c1?style=for-the-badge&logo=circuitverse&logoColor=white)](https://github.com/HardwareUAs/Others/tree/main/UPS%205V) [![15~24V / 3S](https://img.shields.io/badge/15~24V%20%2F%203S-0969da?style=for-the-badge)](#) [![5V 3.0A](https://img.shields.io/badge/5V%203.0A-cf222e?style=for-the-badge)](#) [![Power-Path](https://img.shields.io/badge/Power--Path-d96419?style=for-the-badge)](#) [![63.7×22.9 mm](https://img.shields.io/badge/63.7%C3%9722.9%20mm-555555?style=for-the-badge)](#)
+
 ---
 
 ## 🤝 Contact & Inquiries
