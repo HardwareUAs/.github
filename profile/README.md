@@ -51,6 +51,8 @@
 
 [![UPS 5V](https://img.shields.io/badge/UPS%205V-6f42c1?style=for-the-badge&logo=circuitverse&logoColor=white)](https://github.com/HardwareUAs/Others/tree/main/UPS%205V) [![15~24V / 3S](https://img.shields.io/badge/15~24V%20%2F%203S-0969da?style=for-the-badge)](#) [![5V 3.0A](https://img.shields.io/badge/5V%203.0A-cf222e?style=for-the-badge)](#) [![Power-Path](https://img.shields.io/badge/Power--Path-d96419?style=for-the-badge)](#) [![63.7×22.9 mm](https://img.shields.io/badge/63.7%C3%9722.9%20mm-555555?style=for-the-badge)](#)
 
+[![I2S PCM audio](https://img.shields.io/badge/I2S%20PCM%20audio-6f42c1?style=for-the-badge&logo=circuitverse&logoColor=white)](https://github.com/HardwareUAs/Others/tree/main/I2S%20PCM%20audio) [![3.3V](https://img.shields.io/badge/3.3V-0969da?style=for-the-badge)](#) [![I2S / PCM](https://img.shields.io/badge/I2S%20%2F%20PCM-2da44e?style=for-the-badge)](#) [![18.9×8.6 mm](https://img.shields.io/badge/18.9%C3%978.6%20mm-555555?style=for-the-badge)](#)
+
 ---
 
 ## 🤝 Contact & Inquiries
